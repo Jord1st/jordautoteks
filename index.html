@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Bank Teks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Bank Teks</h2>
+
+  <input id="reff" placeholder="Masukkan kata kunci" oninput="showSuggestions()">
+  <button onclick="cekData()">Cek Data</button>
+
+  <!-- SUGGESTIONS -->
+  <div id="suggestions"></div>
+
+  <div id="hasil">
+    Masukkan kata kunci lalu klik "Cek Data"
+  </div>
+
+  <button class="bottom-btn" onclick="bukaResponses()">
+    Responses List
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html><button id="copyBtn" onclick="copyHasil()">Copy</button>

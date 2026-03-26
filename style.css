@@ -1,0 +1,45 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+
+input, button {
+  padding: 10px;
+  margin: 5px;
+}
+
+button {
+  cursor: pointer;
+}
+
+#hasil {
+  margin-top: 20px;
+  border: 1px solid #ccc;
+  padding: 15px;
+  min-height: 100px;
+}
+
+.bottom-btn {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  padding: 12px;
+}
+
+.item {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+.item b {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.item small {
+  display: block;
+  margin-top: 5px;
+  color: gray;
+}

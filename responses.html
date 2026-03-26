@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Responses List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="loadResponses()">
+
+  <h2>Responses List</h2>
+
+  <!-- FORM TAMBAH DATA -->
+  <input id="keyBaru" placeholder="kata kunci">
+  <input id="textBaru" placeholder="isi teks">
+  <button onclick="tambahData()">Tambah</button>
+
+  <br><br>
+
+  <!-- SEARCH -->
+  <input id="search" placeholder="Cari..." oninput="cariData()">
+
+  <hr>
+
+  <!-- LIST -->
+  <div id="list"></div>
+
+  <button class="bottom-btn" onclick="window.location.href='index.html'">
+    Kembali
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
